@@ -7,3 +7,4 @@ Welcome to the LoonaBilling wiki!
 | ------------- | ------------- | ------------- |
 | Windows 11  | ✔️  | ✔️ |
 | Ubuntu 20.04  | ✔️  | ✔️ |
+| Ubuntu 18.04  | ❌  | ❌ |
