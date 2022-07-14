@@ -1,4 +1,5 @@
 # Screenshots
+These are **OLD SCREENSHOTS.** I will update them soon.
 
 ## Homepage
 ![Loona - Home](https://user-images.githubusercontent.com/28388670/174701880-d804aebe-e997-4256-985e-746c9a717848.png)
