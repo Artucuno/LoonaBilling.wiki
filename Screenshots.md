@@ -1,14 +1,25 @@
 # Screenshots
-These are **OLD SCREENSHOTS.** I will update them soon.
+These screenshots are from Version 1.9
 
-## Homepage
-![Loona - Home](https://user-images.githubusercontent.com/28388670/174701880-d804aebe-e997-4256-985e-746c9a717848.png)
-## Store
-![Loona - Store](https://user-images.githubusercontent.com/28388670/174704938-ac06d908-af7c-4cff-8df9-ffe234c49768.png)
-## About
-![Loona - About](https://user-images.githubusercontent.com/28388670/174705029-2e8c32d3-48bc-460a-a38f-e9cdb3d3b186.png)
-## Contact
-![Loona - Contact](https://user-images.githubusercontent.com/28388670/174705047-ecb0125b-fb39-4c82-8f82-67af7c36c062.png)
+## Main Pages
+These are some of the main pages
+### Homepage
+![image](https://user-images.githubusercontent.com/28388670/179677210-fb917060-9084-49df-be95-470f7d286f0f.png)
+### Store
+![image](https://user-images.githubusercontent.com/28388670/179677568-a1905eb3-d627-43cf-b071-49c98e95cca1.png)
+### About
+![image](https://user-images.githubusercontent.com/28388670/179677634-9a177dfa-eec7-4b05-a329-644224704ec5.png)
+### Contact
+![image](https://user-images.githubusercontent.com/28388670/179677678-5160427c-9c07-46f8-9bee-687e85ac13ff.png)
 ## Admin Dashboard
-![localhost_admin](https://user-images.githubusercontent.com/28388670/174705143-bf28ec8d-1127-4124-998d-26bc4f0be9a8.png)
+### Dashboard
+![image](https://user-images.githubusercontent.com/28388670/179677728-d239e533-b7e0-4c9c-9026-8196930da69d.png)
+### Branding
+![image](https://user-images.githubusercontent.com/28388670/179677914-57fc3c80-31db-448c-a729-baf53c4d2e2d.png)
+### Themes
+![image](https://user-images.githubusercontent.com/28388670/179677952-d3742fca-1311-42e5-b3cf-1a985050791e.png)
+### Modules
+![image](https://user-images.githubusercontent.com/28388670/179678010-0734f038-7305-48c6-bd0c-15832688d7a1.png)
+### File Manager
+![image](https://user-images.githubusercontent.com/28388670/179678064-720f7a6c-a180-4945-8026-8af05e4a7080.png)
 
