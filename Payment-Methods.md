@@ -1,8 +1,8 @@
 # Payment Methods
 This page shows you how to setup payments.
 
-# Stripe
+## Stripe
 Soon
 
-# PayPal
+## PayPal
 Soon
